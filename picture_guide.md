@@ -1,1 +1,0 @@
-Simple picture guide showing common commands
